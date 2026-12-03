@@ -1,0 +1,72 @@
+[
+    {
+        "nome": "Royal Cards",
+        "categoria": "Cartas",
+        "descricao": "Espaço conceitual inspirado nos clássicos jogos de cartas.",
+        "simbolo": "♠",
+        "tipo": "Ambiente temático"
+    },
+    {
+        "nome": "Golden Wheel",
+        "categoria": "Clássico",
+        "descricao": "Experiência visual inspirada nas tradicionais rodas de cassino.",
+        "simbolo": "◆",
+        "tipo": "Ambiente temático"
+    },
+    {
+        "nome": "Tuffs Lounge",
+        "categoria": "Lounge",
+        "descricao": "Ambiente premium com identidade visual elegante e moderna.",
+        "simbolo": "♣",
+        "tipo": "Ambiente temático"
+    },
+    {
+        "nome": "Red Room",
+        "categoria": "Temático",
+        "descricao": "Ambiente temático criado para completar a experiência Tuffs.",
+        "simbolo": "♥",
+        "tipo": "Ambiente temático"
+    },
+    {
+        "nome": "Noite Dourada",
+        "categoria": "Evento temático",
+        "descricao": "Uma noite temática com decoração e identidade visual especial.",
+        "simbolo": "01",
+        "tipo": "Destaque da marca"
+    },
+    {
+        "nome": "Experiência VIP",
+        "categoria": "Experiência especial",
+        "descricao": "Apresentação especial da história e identidade da Tuffs.",
+        "simbolo": "03",
+        "tipo": "Destaque da marca"
+    },
+    {
+        "nome": "Tour Tuffs Lounge",
+        "categoria": "Visita conceitual",
+        "descricao": "Apresentação do ambiente reservado e do conceito premium da marca.",
+        "simbolo": "02",
+        "tipo": "Destaque da marca"
+    },
+    {
+        "nome": "Tour da Marca",
+        "categoria": "Apresentação",
+        "descricao": "Apresentação institucional da proposta e da identidade visual da Tuffs.",
+        "simbolo": "✦",
+        "tipo": "Experiência complementar fictícia"
+    },
+    {
+        "nome": "Galeria de Símbolos",
+        "categoria": "Exposição visual",
+        "descricao": "Exibição dos símbolos, naipes e elementos gráficos usados na identidade da marca.",
+        "simbolo": "♦",
+        "tipo": "Experiência complementar fictícia"
+    },
+    {
+        "nome": "Espaço de Convivência",
+        "categoria": "Convivência",
+        "descricao": "Espaço conceitual para conhecer a ambientação e os elementos visuais do projeto.",
+        "simbolo": "★",
+        "tipo": "Experiência complementar fictícia"
+    }
+]
